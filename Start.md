@@ -4,3 +4,5 @@
 <p>Update mechanism is provided via ClickOnce technology which request to have trusted certificate which I don't possess, so you have to trust my self signed one (everything shows up on setup). Don't be afraid you are doing something risky, my software is not for scanning and analysing your emails - if you don't trust this statement, you can always check for it in source code. I hope you find Mail Sync useful, enjoy</p>
 <p>My software relies on <a href="http://mfcmapi.codeplex.com/">MFCMAPI</a> for converting emails between MIME and MAPI format which is great piece of work</p>
 <p>If you want some more info, go to Documentation section</p>
+<strong>UPDATE</strong>
+As from version 1.5.0.0 MailSync doesn't need Windows Mail anymore - Microsoft has changed way Windows Mail is working in Windows 10, so there is no emails available in users' Documents anymore and MailSync was useless..But with version 1.5.0.0 separate email syncing module has been added and it is working again - no need cooperation with Windows Mail
