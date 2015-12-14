@@ -29,9 +29,16 @@ Then it is really helpful to create Search Folder on Folder tab for current dire
 
 If you take a look on menu of Mail Sync you will see following tab
 
-![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/add_in_ribbon.PNG)
+![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/menu.PNG)
 
-Then you may select _Pick Up Windows Mail Emali Directory_ - application is going to find mail directory and then you should choose Import To Outlook. After conversion, emails are copied to selected directory (for example _current _)
+Then you may select _Sync Online_ - application is going to try sync with your remote server. First time, you will be asked for choosing server and protocol:
+![Sync options](https://github.com/kansasdev/mailsync/blob/master/wiki_images/sync.PNG)
+after that (don't try set other options unless problems with syncing) you will be asked for password and username
+![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/pass.PNG)
+Third step would be choosing remote folder:
+![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/syncopt.PNG)
+After remote synchronization you should press _Pick up Windows Mail Email Directory_ and choose inbox or sent local folder.
+Finally, after conversion from previous step, you should choose Import To Outlook. After that emails are copied to selected directory inside Outlook (for example _current _)
 After some time of using you should clean up outlook folders (_current_ to _arch_ moving) and clean up local disk archive (_Directory Cleaning_)
 
 If you find some bugs - feel free to share them with me.
