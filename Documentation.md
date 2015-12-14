@@ -29,10 +29,10 @@ Then it is really helpful to create Search Folder on Folder tab for current dire
 
 If you take a look on menu of Mail Sync you will see following tab
 
-![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/menu.png)
+![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/menu.PNG)
 
 Then you may select _Sync Online_ - application is going to try sync with your remote server. First time, you will be asked for choosing server and protocol:
-![Sync options](https://github.com/kansasdev/mailsync/blob/master/wiki_images/sync.png)
+![Sync options](https://github.com/kansasdev/mailsync/blob/master/wiki_images/setup.png)
 after that (don't try set other options unless problems with syncing) you will be asked for password and username
 ![Mail Sync menu](https://github.com/kansasdev/mailsync/blob/master/wiki_images/pass.png)
 Third step would be choosing remote folder:
