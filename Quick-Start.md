@@ -8,7 +8,7 @@ After installing my AddIn you have to press:
 ***
 
 BTW
-Don't forget to clean up emails in your Outlook folder - because it slows down syncing emails
+Don't forget to clean up emails (move to another folder or archive) in your Outlook folder - because it slows down syncing emails, having thousands of emails slows down finding duplicates to avoid inserting same emails again and again
 
 ## Known issues
 * I haven't discovered yet how properly set sync period time in Exchange Active Sync protocol, so sometimes my program is syncing mails not as you may expect - program is choosing shorter or longer period of time, especially when you are syncing Sent Items folder, don't have idea how to fix it at the moment
