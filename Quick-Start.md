@@ -4,6 +4,8 @@ After installing my AddIn you have to press:
 * _Sync Online_ buton entering neccessary informations
 * _Pick Windows Mail Directory Up_ buton and choosing right directory (inbox or sent items) to convert mail to msg format of Outlook program
 *  _Import to Outlook_ button to import emails to choosen directory of Outlook folder structure
+BTW
+Don't forget to clean up emails in your Outlook folder - because it slows down syncing emails
 
 ## Known issues
 * I haven't discovered yet how properly set sync period time in Exchange Active Sync protocol, so sometimes my program is syncing mails not as you may expect - program is choosing shorter or longer period of time, especially when you are syncing Sent Items folder, don't have idea how to fix it at the moment
