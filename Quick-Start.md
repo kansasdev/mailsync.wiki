@@ -8,4 +8,3 @@ After installing my AddIn you have to press:
 ## Known issues
 * I haven't discovered yet how properly set sync period time in Exchange Active Sync protocol, so sometimes my program is syncing mails not as you may expect - program is choosing shorter or longer period of time, especially when you are syncing Sent Items folder, don't have idea how to fix it at the moment
 * If your language has special national characters, encoded emails might be decoded not properly - let me know if you have problems because it is needed to fill table inside code then.
-* When converting emails sharing violation sometimes is appearing, working now to fix it
